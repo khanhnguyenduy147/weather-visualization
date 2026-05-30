@@ -46,6 +46,8 @@ Báo cáo này mô tả quá trình tiền xử lý dữ liệu, lý do lựa ch
 
 ### 3.1 Heatmap — Nhiệt độ trung bình hàng tháng theo thành phố
 
+![A](output/weather_heatmap.png)
+
 **Lý do chọn Heatmap:**  
 Heatmap là lựa chọn tự nhiên khi cần so sánh một biến số định lượng (nhiệt độ) trên **hai trục phân loại** (thành phố × tháng). Người đọc có thể quét mắt theo hàng để thấy biên độ dao động theo mùa của một thành phố, hoặc quét theo cột để so sánh nhiều thành phố trong cùng một tháng — điều mà biểu đồ đường hay cột khó làm gọn trong một khung hình.
 
@@ -59,7 +61,7 @@ Heatmap là lựa chọn tự nhiên khi cần so sánh một biến số địn
 ---
 
 ### 3.2 Scatter Plot — Nhiệt độ vs Độ ẩm, kích thước = Lượng mưa
-
+![B](output/weather_scatter.png)
 **Lý do chọn Scatter Plot:**  
 Biểu đồ phân tán cho phép mã hóa **ba biến liên tục** trong một khung hình duy nhất: nhiệt độ (trục Y), độ ẩm (trục X) và lượng mưa (kích thước điểm), đồng thời dùng màu sắc để phân biệt thành phố. Đây là cách hiệu quả để kiểm tra **tương quan đa chiều** và phát hiện cụm dữ liệu theo vùng khí hậu — điều mà heatmap hay biểu đồ đường không làm được với cùng mức độ chi tiết.
 
@@ -74,7 +76,7 @@ Biểu đồ phân tán cho phép mã hóa **ba biến liên tục** trong một
 ---
 
 ### 3.3 Heatmap — Dị thường nhiệt độ toàn cầu NASA GISTEMP (1880–2025)
-
+![C](output/global_temp_heatmap.png)
 **Lý do chọn Heatmap:**  
 Với ~1.740 điểm dữ liệu (145 năm × 12 tháng), heatmap là công cụ duy nhất có thể hiển thị **toàn bộ chuỗi thời gian** trong một hình ảnh mà vẫn đọc được xu hướng. Biểu đồ đường sẽ quá rối, còn bảng số hoàn toàn không thể hiện xu hướng thị giác.
 
@@ -90,7 +92,7 @@ Với ~1.740 điểm dữ liệu (145 năm × 12 tháng), heatmap là công cụ
 ---
 
 ### 3.4 Line Chart — Lượng mưa hàng tháng theo địa điểm Minnesota (1927–1936)
-
+![AA](output/minnesota_precip_line.png)
 **Lý do chọn Line Chart:**  
 Biểu đồ đường là lựa chọn chuẩn mực cho **dữ liệu chuỗi thời gian liên tục** với nhiều nhóm (site). Nó nhấn mạnh tính liên tục và cho phép người đọc theo dõi từng địa điểm theo thời gian, đồng thời so sánh **chênh lệch giữa các địa điểm** tại bất kỳ thời điểm nào.
 
